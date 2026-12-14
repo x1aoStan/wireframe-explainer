@@ -1,0 +1,5 @@
+interface:
+  display_name: "山河线框 · 三维科普动画"
+  short_description: "从题目独立构思三维线框动画，用镜头、结构和光讲清空间关系"
+  default_prompt: "请用 $wireframe-explainer 根据我的主题独立设计并制作一段三维线框短片，完成验片并交付成片。"
+
